@@ -4,7 +4,7 @@
 
 **My role:** Lead System Engineer. I coordinated the subsystem work and verified the technical results of each analysis, re-running those whose outputs looked inconsistent.
  
-![Concept of operations](results/concept_of_operations.png)
+![Concept of operations](microgravity-sounding-rocket/results/concept_of_operations.png)
  
 ## Customer requirements
  
@@ -32,7 +32,7 @@ The low initial chamber pressure (15 bar) and the regressive grain keep the acce
  
 | Exploded view | Grain sections |
 |---|---|
-| ![Exploded view of the vehicle](results/vehicle_exploded_view.png) | ![Rod-and-tube grain sections](results/grain_sections.png) |
+| ![Exploded view of the vehicle](microgravity-sounding-rocket/results/vehicle_exploded_view.png) | ![Rod-and-tube grain sections](microgravity-sounding-rocket/results/grain_sections.png) |
  
 ## Approach
  
@@ -78,11 +78,11 @@ The capsule stays within both microgravity limits for about 280 s. The accelerat
  
 | Thrust | Total acceleration |
 |---|---|
-| ![Thrust](results/thrust.png) | ![Total acceleration](results/total_acceleration.png) |
+| ![Thrust](microgravity-sounding-rocket/results/thrust.png) | ![Total acceleration](microgravity-sounding-rocket/results/total_acceleration.png) |
  
 | Altitude vs downrange | Microgravity quality |
 |---|---|
-| ![Altitude vs downrange](results/altitude_vs_downrange.png) | ![Microgravity quality](results/microgravity_quality.png) |
+| ![Altitude vs downrange](microgravity-sounding-rocket/results/altitude_vs_downrange.png) | ![Microgravity quality](microgravity-sounding-rocket/results/microgravity_quality.png) |
  
 **Monte Carlo analysis**
  
@@ -92,7 +92,7 @@ The capsule stays within both microgravity limits for about 280 s. The accelerat
  
 | Apogee distribution (16,807 cases) | Landing points under wind (1,500 cases) |
 |---|---|
-| ![Apogee distribution](results/monte_carlo_apogee.png) | ![Landing dispersion under wind](results/monte_carlo_wind_landing.png) |
+| ![Apogee distribution](microgravity-sounding-rocket/results/monte_carlo_apogee.png) | ![Landing dispersion under wind](microgravity-sounding-rocket/results/monte_carlo_wind_landing.png) |
  
 ## Repository structure
  
