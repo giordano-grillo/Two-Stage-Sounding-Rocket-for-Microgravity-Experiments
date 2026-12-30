@@ -1,6 +1,6 @@
 # **µExpress: Two-Stage Sounding Rocket for Microgravity Experiments**
  
-µExpress is the conceptual design of a two-stage solid-propellant sounding rocket that carries a 50 kg microgravity capsule above 200 km and recovers it under parachutes. It was developed by an eight-student team, *laMASA*, for the **Launch Systems** course at Politecnico di Milano (A.Y. 2022-23). The work covers the vehicle from customer requirements to a Monte Carlo assessment of the flight.
+µExpress is the conceptual design of a two-stage solid-propellant sounding rocket that carries a 50 kg microgravity capsule above 200 km and recovers it under parachutes. It was developed by an eight-student team for the **Launch Systems** course at Politecnico di Milano (A.Y. 2022-23). The work covers the vehicle from customer requirements to a Monte Carlo assessment of the flight.
 
 **My role:** Lead System Engineer. I coordinated the subsystem work and verified the technical results of each analysis, re-running those whose outputs looked inconsistent.
  
